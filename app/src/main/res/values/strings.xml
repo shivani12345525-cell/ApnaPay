@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ApnaPay</string>
+    <string name="demo_mode_badge">Demo Wallet</string>
+    <string name="demo_mode_notice">Simulated on-device wallet for testing. No real bank money or real SMS/UPI network.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_pay">Pay</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_toggle_balance">Toggle balance visibility</string>
+    <string name="cd_copy_upi">Copy UPI ID</string>
+    <string name="cd_show_qr">Show My QR Code</string>
+    <string name="cd_wallet_banner">ApnaPay wallet card artwork</string>
+    <string name="cd_rewards_banner">ApnaPay cashback rewards illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share_receipt">Share payment receipt</string>
+</resources>

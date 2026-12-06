@@ -1,0 +1,6 @@
+{
+  "name": "ApnaPay",
+  "description": "ApnaPay digital wallet and UPI-style payment demo app with instant transfers, QR pay, bill payments, and cloud-synced transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
